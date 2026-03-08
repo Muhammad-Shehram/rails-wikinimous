@@ -7,3 +7,21 @@
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
+
+# db/seeds.rb
+require 'faker'
+
+puts "Cleaning database..."
+Article.destroy_all
+
+puts "Creating 10 fake articles..."
+
+10.times do
+  article = Article.create!(
+    title: Faker::Book.title,
+    content: Faker::Lorem.paragraphs(number: 6).join("\n\n")
+  )
+  puts "Created article: #{article.title}"
+end
+
+puts "Finished! You now have #{Article.count} articles in your wiki."

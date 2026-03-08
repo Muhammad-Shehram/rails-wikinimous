@@ -13,3 +13,38 @@
  *= require_tree .
  *= require_self
  */
+ /* Google Font for a modern feel */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f8f9fa;
+  color: #212529;
+}
+
+.wiki-container {
+  max-width: 800px;
+  margin: 40px auto;
+  background: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.article-title {
+  font-weight: 700;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.article-content {
+  line-height: 1.8;
+  font-size: 1.1rem;
+}
+
+.wiki-nav {
+  background-color: #343a40;
+  padding: 15px 0;
+  margin-bottom: 30px;
+}

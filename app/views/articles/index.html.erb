@@ -1,0 +1,15 @@
+<div class="container mt-5">
+  <div class="list-group shadow-sm">
+    <% @articles.each do |article| %>
+      <%= link_to article_path(article), class: "list-group-item list-group-item-action py-3" do %>
+        <div class="d-flex w-100 justify-content-between align-items-center">
+          <h5 class="mb-1 text-primary">
+            <i class="fa-solid fa-file-lines me-2 text-secondary"></i>
+            <%= article.title %>
+          </h5>
+          <small class="text-muted">Read more <i class="fa-solid fa-chevron-right ms-1"></i></small>
+        </div>
+      <% end %>
+    <% end %>
+  </div>
+</div>

@@ -1,0 +1,16 @@
+<%= form_with model: article, class: "bg-white p-4 shadow-sm rounded border" do |f| %>
+  <div class="mb-3">
+    <%= f.label :title, class: "form-label fw-bold" %>
+    <%= f.text_field :title, class: "form-control form-control-lg", placeholder: "e.g. The History of Ruby" %>
+  </div>
+
+  <div class="mb-4">
+    <%= f.label :content, class: "form-label fw-bold" %>
+    <%= f.text_area :content, class: "form-control", rows: 10, placeholder: "Write your article content here..." %>
+  </div>
+
+  <div class="d-grid gap-2">
+    <%= f.submit class: "btn btn-success btn-lg" %>
+    <%= link_to "Cancel", articles_path, class: "btn btn-link text-muted" %>
+  </div>
+<% end %>
